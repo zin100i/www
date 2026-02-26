@@ -110,7 +110,7 @@
         
         // 1. 미세먼지 (에어코리아)
         try {
-            const dUrl = `http://apis.data.go.kr/B552584/ArpltnInforInqireSvc/getMsrstnAcctoRltmMesureDnsty?stationName=${encodeURIComponent(station)}&dataTerm=daily&ver=1.0&returnType=json&serviceKey=${key}`;
+            const dUrl = `https://apis.data.go.kr/B552584/ArpltnInforInqireSvc/getMsrstnAcctoRltmMesureDnsty?stationName=${encodeURIComponent(station)}&dataTerm=daily&ver=1.0&returnType=json&serviceKey=${key}`;
             const dRes = await fetch(dUrl);
             const dData = await dRes.json();
             const item = dData.response.body.items[0];
